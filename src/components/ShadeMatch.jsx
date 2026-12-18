@@ -1,0 +1,4 @@
+import React from "react";
+export default function ShadeMatch(){return <>
+<section id={"match"}>{"\n"}<div className={"frame"}><img alt={"A close-up of a soft rose lip and luminous cheeks"} src={"/assets/2bb1c62483b49617.webp"} loading={"lazy"} /></div>{"\n"}<div className={"find"}>{"\n"}<small><svg><use href={"#bloom"}></use></svg>{"Shade finder"}</small>{"\n"}<h2>{"Find your"}<br /><i>{"colour."}</i></h2>{"\n"}<p>{"A bare hint of rose or a pop of berry? Pick the colours and finishes you love in three quick steps."}</p>{"\n"}<button className={"solid"} data-act={"quiz"}>{"Take the quiz"}</button>{"\n"}<img className={"glass"} src={"/assets/a200adc06b34211d.webp"} alt={""} loading={"lazy"} /><img className={"glass tiny"} src={"/assets/ebd64b2285145b5f.webp"} alt={""} loading={"lazy"} />{"\n"}</div>{"\n"}</section>
+</>;}
