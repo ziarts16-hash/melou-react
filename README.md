@@ -1,4 +1,4 @@
-# Mélou React
+# Mélou 
 
 Run `npm install` then `npm run dev`. Production: `npm run build` and `npm run preview`.
 
